@@ -1,6 +1,5 @@
 * [HOME](https://github.com/U22suzukiTeam/U22Team/wiki)
 * ユースケース
-  * その他
   * ユーザー管理
     * [ログイン処理](https://github.com/U22suzukiTeam/U22Team/wiki/%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E5%87%A6%E7%90%86)
     * [ユーザー登録](https://github.com/U22suzukiTeam/U22Team/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E7%99%BB%E9%8C%B2)
@@ -16,3 +15,7 @@
     * [ルーム地図処理＠退室](https://github.com/U22suzukiTeam/U22Team/wiki/%E3%83%AB%E3%83%BC%E3%83%A0%E9%80%80%E5%AE%A4%E6%99%82%E3%81%AE%E5%9C%B0%E5%9B%B3%E3%81%AE%E5%87%A6%E7%90%86)
     * [入室処理](https://github.com/U22suzukiTeam/U22Team/wiki/%E5%85%A5%E5%AE%A4%E5%87%A6%E7%90%86)
     * [退室処理](https://github.com/U22suzukiTeam/U22Team/wiki/%E9%80%80%E5%AE%A4%E5%87%A6%E7%90%86)
+  * その他
+    * [テーブル設計](https://github.com/U22suzukiTeam/U22Team/wiki/%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E8%A8%AD%E8%A8%88)
+    * [ユースケーステンプレート](https://github.com/U22suzukiTeam/U22Team/wiki/%E3%83%A6%E3%83%BC%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%B9%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88)
+    
