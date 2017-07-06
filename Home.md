@@ -1,1 +1,1 @@
-Welcome to the U22Team wiki!
+ここはU22Teamのwikiだ。何もない所だが、ゆっくりしていきたまえ
