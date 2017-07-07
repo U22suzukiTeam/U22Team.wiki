@@ -8,7 +8,7 @@ Class "ユーザ情報" as user {
 
 Class "ルーム情報" as room {
   +ルームID[主]
-  #ユーザID[外]
+  表示エリア
   削除フラグ
 }
 
@@ -24,13 +24,6 @@ Class "発言" as chat {
   +発言ID[主]
   #メンバーID[外]
   タイムスタンプ
-  送信成功フラグ
-}
-
-Class "地図情報" as map{
-  +地図ID[主]
-  #ルームID[外]
-  地図情報
 }
 
 Class "位置情報" as point{
@@ -41,8 +34,7 @@ Class "位置情報" as point{
   削除フラグ
 }
 
-user "0..*"--ri--"1" room
-member "1"--ri--"0..*" chat
-room "1"--ri--"1" map
-room "1"--do--"0..*" member
-member "1"--le--"0..*" point
+user "1"--down-->"0..*" member
+room "1"--down-->"1..*  " member
+member "1"--down-->"0..*" point
+member "1"--down-->"0..*" chat
