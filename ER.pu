@@ -12,6 +12,13 @@ Class "ルーム情報" as room {
   削除フラグ
 }
 
+Class "目的地" as destination {
+  +目的地ID[主]
+  #ルームID[外]
+  座標
+  削除flg
+}
+
 Class "メンバー情報" as member{
   +メンバーID[主]
   #ユーザID[外]
@@ -23,6 +30,7 @@ Class "メンバー情報" as member{
 Class "発言" as chat {
   +発言ID[主]
   #メンバーID[外]
+  発言内容
   タイムスタンプ
 }
 
@@ -35,6 +43,7 @@ Class "位置情報" as point{
 }
 
 user "1"--down-->"0..*" member
-room "1"--down-->"1..*  " member
+room "1"--down-->"1..*" member
+room "1"--down-->"0..*" destination
 member "1"--down-->"0..*" point
 member "1"--down-->"0..*" chat
