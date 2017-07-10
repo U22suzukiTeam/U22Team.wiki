@@ -14,11 +14,10 @@
     * [ルーム地図処理＠退室](https://github.com/U22suzukiTeam/U22Team/wiki/%E3%83%AB%E3%83%BC%E3%83%A0%E9%80%80%E5%AE%A4%E6%99%82%E3%81%AE%E5%9C%B0%E5%9B%B3%E3%81%AE%E5%87%A6%E7%90%86)
     * [入室処理](https://github.com/U22suzukiTeam/U22Team/wiki/%E5%85%A5%E5%AE%A4%E5%87%A6%E7%90%86)
     * [退室処理](https://github.com/U22suzukiTeam/U22Team/wiki/%E9%80%80%E5%AE%A4%E5%87%A6%E7%90%86)
-* その他
+* テーブル関係
   * [テーブル設計](https://github.com/U22suzukiTeam/U22Team/wiki/%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E8%A8%AD%E8%A8%88)
   * [テーブルに格納されうるデータ列](https://github.com/U22suzukiTeam/U22Team/wiki/%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%81%AB%E6%A0%BC%E7%B4%8D%E3%81%95%E3%82%8C%E3%81%86%E3%82%8B%E3%83%87%E3%83%BC%E3%82%BF%E5%88%97)
+* その他
   * [ユースケーステンプレート](https://github.com/U22suzukiTeam/U22Team/wiki/%E3%83%A6%E3%83%BC%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%B9%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88)
   * [ページ一覧](https://github.com/U22suzukiTeam/U22Team/wiki/%E3%83%9A%E3%83%BC%E3%82%B8%E4%B8%80%E8%A6%A7)
-    
-
-    
+  * [ER図](https://github.com/U22suzukiTeam/U22Team/wiki/ER%E5%9B%B3)
