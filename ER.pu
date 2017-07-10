@@ -33,16 +33,7 @@ Class "発言" as chat {
   タイムスタンプ
 }
 
-Class "位置情報" as point{
-  +位置情報ID[主]
-  #メンバーID[外]
-  位置情報
-  タイムスタンプ
-  削除フラグ
-}
-
 user "1"--down-->"0..*" member
 room "1"--down-->"1..*" member
 room "1"--down-->"0..*" destination
-member "1"--down-->"0..*" point
 member "1"--down-->"0..*" chat
