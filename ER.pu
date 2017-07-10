@@ -8,7 +8,7 @@ Class "ユーザ情報" as user {
 
 Class "ルーム情報" as room {
   +ルームID[主]
-  表示エリア
+  アドレス
   削除フラグ
 }
 
@@ -16,15 +16,14 @@ Class "目的地" as destination {
   +目的地ID[主]
   #ルームID[外]
   座標
-  削除flg
+  削除フラグ
 }
 
 Class "メンバー情報" as member{
   +メンバーID[主]
   #ユーザID[外]
   #ルームID[外]
-  タイムスタンプ（入室時）
-  タイムスタンプ（退室時）
+  削除フラグ
 }
 
 Class "発言" as chat {
